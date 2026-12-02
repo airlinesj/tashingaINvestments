@@ -2,7 +2,15 @@
 
 import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
-import { ArrowDown, ArrowRight, MessageCircle, ShoppingBasket } from "lucide-react";
+import {
+  ArrowDown,
+  ArrowRight,
+  Boxes,
+  CookingPot,
+  MessageCircle,
+  ShoppingBasket,
+  type LucideIcon,
+} from "lucide-react";
 import type { Department } from "@/data/storeData";
 
 type Props = {
@@ -15,11 +23,11 @@ const paths: {
   title: string;
   text: string;
   department: Department;
-  icon: string;
+  icon: LucideIcon;
 }[] = [
-  { title: "Retail groceries", text: "Everyday pantry and household essentials.", department: "retail", icon: "shopping_basket" },
-  { title: "Bulk & wholesale", text: "Larger quantities for shops and events.", department: "bulk", icon: "inventory_2" },
-  { title: "Kitchenware & home", text: "Cookware, cups and practical home finds.", department: "kitchenware", icon: "skillet" },
+  { title: "Retail groceries", text: "Everyday pantry and household essentials.", department: "retail", icon: ShoppingBasket },
+  { title: "Bulk & wholesale", text: "Larger quantities for shops and events.", department: "bulk", icon: Boxes },
+  { title: "Kitchenware & home", text: "Cookware, cups and practical home finds.", department: "kitchenware", icon: CookingPot },
 ];
 
 const headline = ["Everyday", "groceries,", "mealie", "meal", "&", "kitchenware", "for", "Norton."];
@@ -169,7 +177,9 @@ export function Hero({ onChooseDepartment, onEnterStore, onOpenInquiry }: Props)
                 transition={{ delay: reduceMotion ? 0 : index * 0.07, duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
                 className="group flex min-h-[72px] items-center gap-3 rounded-xl text-left transition hover:bg-white/[0.06] sm:px-3"
               >
-                <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-emerald-200 transition group-hover:bg-emerald-300 group-hover:text-forest-deep"><span className="material-symbols-rounded" aria-hidden="true">{path.icon}</span></span>
+                <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-emerald-200 transition group-hover:bg-emerald-300 group-hover:text-forest-deep">
+                  <path.icon size={22} strokeWidth={1.8} aria-hidden="true" />
+                </span>
                 <span className="min-w-0 flex-1"><span className="block text-sm font-extrabold text-white">{path.title}</span><span className="mt-1 block text-xs text-white/55">{path.text}</span></span>
                 <ArrowRight size={16} className="shrink-0 text-white/40 transition group-hover:translate-x-1 group-hover:text-white" />
               </motion.button>

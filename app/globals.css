@@ -74,32 +74,6 @@ h3 {
   font-family: "Rubik Variable", "Nunito Sans Variable", Arial, sans-serif;
 }
 
-.material-symbols-rounded {
-  font-family: "Material Symbols Rounded Subset";
-  font-weight: 400;
-  font-style: normal;
-  font-size: 20px;
-  line-height: 1;
-  letter-spacing: normal;
-  text-transform: none;
-  display: inline-block;
-  white-space: nowrap;
-  word-wrap: normal;
-  direction: ltr;
-  font-feature-settings: "liga";
-  -webkit-font-feature-settings: "liga";
-  -webkit-font-smoothing: antialiased;
-  font-variation-settings: "FILL" 0, "wght" 500, "GRAD" 0, "opsz" 24;
-}
-
-@font-face {
-  font-family: "Material Symbols Rounded Subset";
-  font-style: normal;
-  font-display: optional;
-  font-weight: 500;
-  src: url("/fonts/material-symbols-rounded.ttf") format("truetype");
-}
-
 .focus-ring:focus-visible,
 a:focus-visible,
 button:focus-visible,
