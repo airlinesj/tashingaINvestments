@@ -1,0 +1,153 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --forest: #14532d;
+  --forest-deep: #0f3d21;
+  --mint: #dcfce7;
+  --ink: #0f172a;
+  --body: #475569;
+  --canvas: #f4f7f5;
+  --line: #e2e8f0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font-family: "Nunito Sans Variable", Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: #bbf7d0;
+  color: var(--forest-deep);
+}
+
+.page-shell {
+  overflow: clip;
+}
+
+.section-wrap {
+  width: min(1180px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--forest);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Rubik Variable", "Nunito Sans Variable", Arial, sans-serif;
+}
+
+.material-symbols-rounded {
+  font-family: "Material Symbols Rounded Subset";
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  font-feature-settings: "liga";
+  -webkit-font-feature-settings: "liga";
+  -webkit-font-smoothing: antialiased;
+  font-variation-settings: "FILL" 0, "wght" 500, "GRAD" 0, "opsz" 24;
+}
+
+@font-face {
+  font-family: "Material Symbols Rounded Subset";
+  font-style: normal;
+  font-display: optional;
+  font-weight: 500;
+  src: url("/fonts/material-symbols-rounded.ttf") format("truetype");
+}
+
+.focus-ring:focus-visible,
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #86efac;
+  outline-offset: 3px;
+}
+
+.hero-grid-pattern {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: linear-gradient(110deg, transparent, #000 65%);
+}
+
+.art-blob {
+  border-radius: 48% 52% 56% 44% / 49% 42% 58% 51%;
+}
+
+.drawer-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+
+.product-photo {
+  transform: scale(1.005);
+  transition: transform 650ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.product-card:hover .product-photo {
+  transform: scale(1.06);
+}
+
+@media (min-width: 768px) {
+  .section-wrap {
+    width: min(1180px, calc(100% - 64px));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
